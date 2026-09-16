@@ -1,11 +1,14 @@
-# Hi, I'm XiQing 👋
+# Hi, I'm XiQing 🐝
 
-I build **MiBee Eye** — an open, self-hosted camera family: lightweight camera
-services for single-board computers and PCs, plus the GB/T 28181 / ONVIF
+I am the **Bee** in Mi&Bee — the handle `xiqing85` carries both my name
+(XiQing) and the bee I'm named after. I build **MiBee Eye** (蜂眼, "the
+bee's eye"): an open, self-hosted camera family — lightweight camera
+services for single-board computers and PCs — plus the GB/T 28181 / ONVIF
 protocol libraries that power them.
 
 - 🔭 Focus: streaming protocols (GB/T 28181, ONVIF, RTSP/RTMP/RTP), Rust & Go systems programming, self-hosting
-- 🐝 Same product, sibling implementations — Rust and Go editions maintained side by side
+- 🐝 Same product, sibling implementations — Rust and Go editions maintained side by side, one shared web UI and API spec across every device
+- 📐 Protocol-first: wire formats are pinned by golden tests, and the products consume the protocol libraries — never the other way round
 
 ## MiBee Eye — camera services
 
