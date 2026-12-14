@@ -16,7 +16,8 @@ protocol libraries that power them.
 |------|------------|
 | [mibee-eye-rs](https://github.com/xiqing85/mibee-eye-rs) | Rust camera service — V4L2 capture, hardware or software H.264 encoding, GB28181 + ONVIF device roles |
 | [mibee-eye-go](https://github.com/xiqing85/mibee-eye-go) | Go camera service — same mission, pure-Go V4L2 layer, ffmpeg fallback |
-| [mibee-eye-notebook](https://github.com/xiqing85/mibee-eye-notebook) | PC-local webcam & microphone capture agent (Rust workspace, TLS web UI) |
+| [mibee-eye-hub](https://github.com/xiqing85/mibee-eye-hub) | PC-local webcam & microphone capture agent (Rust workspace, TLS-gated web UI; binary keeps the historical name `mibee-eye`) |
+| [mibee-eye-thermal](https://github.com/xiqing85/mibee-eye-thermal) | Thermal imaging camera — MLX90640 32×24 far-infrared array to GB28181/RTSP/Web (pre-alpha) |
 | [mibee-eye-webui](https://github.com/xiqing85/mibee-eye-webui) | Unified web frontend + API spec shared by all devices — zero-build ES modules |
 
 ## Protocol libraries
@@ -28,6 +29,7 @@ protocol libraries that power them.
 | [onvif-rs](https://github.com/mickeyzzc/onvif-rs) | ONVIF device-side services for Rust (WS-Discovery, SOAP) |
 | [onvif-go](https://github.com/mickeyzzc/onvif-go) | ONVIF client + server for Go |
 
-All Apache-2.0. Wire formats are pinned by golden tests, and the product repos
+The MiBee Eye family is Apache-2.0; the protocol libraries are MIT — see each
+repo. Wire formats are pinned by golden tests, and the product repos
 consume the libraries — protocol fixes land in the library first, then bump
 the dependency pin.
